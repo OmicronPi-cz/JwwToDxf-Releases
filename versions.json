@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "latest_version": "1.3.0",
+  "minimum_version": "1.2.0",
+  "blocked_versions": [],
+  "message_en": "New version available. Please contact the developer for the updated package.",
+  "message_ja": "新しいバージョンが利用可能です。最新版は開発者までお問い合わせください。"
+}
